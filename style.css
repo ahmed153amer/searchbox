@@ -14,11 +14,13 @@ header{
 }
 a{
     color: black;
+    transition: 0.3s;
 }
 a:hover{
     text-decoration: underline;
     color: blueviolet;
     text-decoration-color: blueviolet;
+
 }
 button{
     border: none;
@@ -28,21 +30,24 @@ button{
     font-size: 16px;
     margin: 7px;
     cursor:pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.251);
 }
 button:hover{
-background-color: rgb(219, 219, 219);
+background-color: rgb(197, 197, 197);
+transition: 0.3s;
+}
+button:active{
+    background-color: rgb(147, 147, 147);
+    transition: 0.3s;
 }
 .search-bar{
     height: auto;
     background-color: rgba(255, 255, 255, 0.701);
-     background-color: #f0f0f0;
+    background-color: #f0f0f0;
     height: 40px;
     padding: 0 12px;
     border: 1px solid #ccc;
     border-radius: 4px;
     box-sizing: border-box;
   }
-
-.rarr:not(span){
-    size: 50px;
-}
